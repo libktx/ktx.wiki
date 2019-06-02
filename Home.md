@@ -1,0 +1,11 @@
+# KTX
+
+Welcome to the **KTX** wiki!
+
+If you are looking for resources on how to use KTX, please refer to the [official LibGDX wiki](https://github.com/libgdx/libgdx/wiki) and README files of each KTX module. Extensions provided by KTX are listed and documented with numerous examples.
+
+### Additional resources
+
+- [The official KTX website](https://libktx.github.io/) with some useful links.
+- [@Quillraven's simple KTX game tutorial](https://github.com/Quillraven/SimpleKtxGame/wiki) teaching the basics.
+- [@jojomickymack's demos](https://github.com/jojomickymack?tab=repositories&q=&type=&language=kotlin) showcasing various modules of the framework. 
