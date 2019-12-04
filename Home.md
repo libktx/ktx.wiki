@@ -9,4 +9,5 @@ If you are looking for resources on how to use KTX, please refer to the [officia
 - [The official KTX website](https://libktx.github.io/) with some useful links.
 - [@Quillraven's simple KTX game tutorial](https://github.com/Quillraven/SimpleKtxGame/wiki) teaching the basics.
 - [@jojomickymack's blog](https://jojomickymack.gitlab.io/reverie/) about KTX.
-- [@jojomickymack's demos](https://github.com/jojomickymack?tab=repositories&q=&type=&language=kotlin) showcasing various modules of the framework. 
+- [@jojomickymack's demos](https://github.com/jojomickymack?tab=repositories&q=&type=&language=kotlin) showcasing various modules of the framework.
+- [awesome-libgdx](https://github.com/rafaskb/awesome-libgdx) repository with links to many useful LibGDX tools and libraries.
