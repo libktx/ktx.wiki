@@ -2,7 +2,12 @@
 
 Welcome to the **KTX** wiki!
 
-If you are looking for resources on how to use KTX, please refer to the [official LibGDX wiki](https://github.com/libgdx/libgdx/wiki) and README files of each KTX module. Extensions provided by KTX are listed and documented with numerous examples.
+Unsure if you want to use the framework? Check out the [[Choosing KTX]] article.
+
+If you are looking for resources on how to use **KTX**, please refer to the
+[official LibGDX wiki](https://github.com/libgdx/libgdx/wiki) and `README.md` files
+of each **KTX** module. Extensions provided by **KTX** are listed and documented with
+numerous examples.
 
 ### Additional resources
 
