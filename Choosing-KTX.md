@@ -1,12 +1,12 @@
-> Should I use KTX?
+> Should I use **KTX**?
 
 If you already use or plan to use [LibGDX](http://libgdx.badlogicgames.com/) along with
 [Kotlin](http://kotlinlang.org/), then **yes** - definitely.
 
-LibGDX comes without native Kotlin support. KTX tries to address this issue by providing
+LibGDX comes without native Kotlin support. **KTX** tries to address this issue by providing
 a wide range of fully tested utilities for various parts of the framework, some of which
 you would probably end up writing yourself from scratch. With detailed usage guides
-and a smooth learning curve, KTX will speed up your development if you are already familiar
+and a smooth learning curve, **KTX** will speed up your development if you are already familiar
 with LibGDX and Kotlin.
 
 In other cases, this question comes down to _should I use LibGDX?_
@@ -28,7 +28,7 @@ entity-compontent-systems, AI, multithreading and physics, among others.
 * Customizable and relatively close to the metal. Can be very performant, despite Java's bad rep.
 * Decent 2D support.
 * Remains among the best options as far as JVM game frameworks and engines go.
-* An ecosystem of official and third-party extensions such as the KTX itself.
+* An ecosystem of official and third-party extensions such as the **KTX** itself.
 
 ### The bad
 
