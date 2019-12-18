@@ -9,10 +9,16 @@ you would probably end up writing yourself from scratch. With detailed usage gui
 and a smooth learning curve, **KTX** will speed up your development if you are already familiar
 with LibGDX and Kotlin.
 
+If you are currently using LibGDX with Java, give Kotlin and **KTX** a try. It might boost your
+performance with features such as nullable types, operator overloads, lambdas, inline methods,
+reified types, coroutines, type-safe builders, extension methods and many others, most of which
+are fully leveraged by **KTX**. With its modern design and pragmatic approach, Kotlin honestly
+feels like Java 2.0 - and **KTX** might feel like LibGDX 2.0 as well.
+
 In other cases, this question comes down to _should I use LibGDX?_
 
-[LibGDX](http://libgdx.badlogicgames.com/) is one of the most popular open source Java game
-frameworks. Unlike some popular game engines, it lacks a visual editor and instead works as
+[LibGDX](http://libgdx.badlogicgames.com/) is one of the most widely used open source Java game
+frameworks. Unlike most popular game engines, it lacks a visual editor and instead works as
 a library that focuses on providing utilities and abstractions that ease game development.
 Let's explore some of its advantages and disadvantages.
 
@@ -79,3 +85,8 @@ You might want to choose a different game framework or engine if you:
 * plan on creating browser games;
 * want to create a 3D game;
 * do not want to deal with JVM and need something even more low-level.
+
+Note that there really is no single correct choice. Each framework and engine comes
+with its costs and downsides. The final advice is to _focus less on tools,_ and more
+on game development. As you get familiar with a framework and game development basics,
+you will be productive regardless of your choice.
