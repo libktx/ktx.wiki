@@ -1,9 +1,11 @@
 > Should I use KTX?
 
 If you already use or plan to use [LibGDX](http://libgdx.badlogicgames.com/) along with
-[Kotlin](http://kotlinlang.org/), then **yes** - definitely. LibGDX comes without native Kotlin
-support. KTX provides a wide range of tested utilities for various parts of the framework,
-some of which you would probably end up writing yourself from scratch. With detailed usage guides
+[Kotlin](http://kotlinlang.org/), then **yes** - definitely.
+
+LibGDX comes without native Kotlin support. KTX tries to address this issue by providing
+a wide range of fully tested utilities for various parts of the framework, some of which
+you would probably end up writing yourself from scratch. With detailed usage guides
 and a smooth learning curve, KTX will speed up your development if you are already familiar
 with LibGDX and Kotlin.
 
@@ -76,4 +78,4 @@ You might want to choose a different game framework or engine if you:
 * want to speed up game development with a visual editor;
 * plan on creating browser games;
 * want to create a 3D game;
-* do not want to deal with JVM and need something even more low level.
+* do not want to deal with JVM and need something even more low-level.
