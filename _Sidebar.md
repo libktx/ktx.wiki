@@ -2,7 +2,8 @@
 
 * **[[Home]]**
   * [[Choosing KTX]]
-* **[Documentation](https://github.com/libktx/ktx/blob/master/README.md)**
+* **Documentation**
+  * [Project documentation](https://github.com/libktx/ktx/blob/master/README.md)
   * Common utilities
     * [ktx-app](https://github.com/libktx/ktx/tree/master/app#ktx-basic-application-utilities)
     * [ktx-graphics](https://github.com/libktx/ktx/tree/master/graphics#ktx-graphics-utilities)
@@ -27,3 +28,4 @@
   * Libraries support
     * [ktx-ashley](https://github.com/libktx/ktx/tree/master/ashley#ktx-ashley-entity-component-system-utilities)
     * [ktx-tiled](https://github.com/libktx/ktx/tree/master/tiled#ktx-tiled-map-editor-utilities)
+  * [Contribution guide](https://github.com/libktx/ktx/blob/develop/.github/CONTRIBUTING.md#contribution-guidelines)
