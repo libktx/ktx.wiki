@@ -18,4 +18,7 @@ numerous examples.
 - [Example applications (issue #19)](https://github.com/libktx/ktx/issues/19) lists a bunch of links, repositories and discussions about the project. It's a good starting point if you're looking for more resources.
 - [awesome-libgdx](https://github.com/rafaskb/awesome-libgdx) repository with links to many useful LibGDX tools and libraries.
 
-When in doubt, feel free to [create an issue with your question](https://github.com/libktx/ktx/issues?q=label%3Aquestion).
+### Getting help
+
+- [`question`-tagged issues]([create an issue with your question](https://github.com/libktx/ktx/issues?q=label%3Aquestion) - feel free to [create a new issue](https://github.com/libktx/ktx/issues/new) and we'll do our best to answer.
+- [StackOverflow tag](https://stackoverflow.com/questions/tagged/libktx) - if your question is not specific to LibKTX utilities and you would also like to ask both the LibKTX and LibGDX community, tag your question with `libgdx` and `libktx`.
