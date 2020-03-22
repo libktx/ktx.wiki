@@ -1,19 +1,24 @@
 > Should I use **KTX**?
 
-If you already use or plan on using [LibGDX](http://libgdx.badlogicgames.com/) along with
+If you plan on using [LibGDX](http://libgdx.badlogicgames.com/) along with
 [Kotlin](http://kotlinlang.org/), then _yes_ - definitely.
 
-LibGDX comes without native Kotlin support. **KTX** tries to address this issue by providing
+LibGDX comes without native Kotlin support. **KTX** tries to address this by providing
 a wide range of fully tested utilities for various parts of the framework, some of which
 you would probably end up writing yourself from scratch. With detailed guides and a smooth
 learning curve, **KTX** will speed up your development if you are already familiar with LibGDX
 and Kotlin.
 
-If you are currently using LibGDX with Java, give Kotlin (and **KTX**) a try. It might boost your
-performance with features such as nullable types, operator overloads, lambdas, inline methods,
-reified types, coroutines, type-safe builders, extension methods and many others, most of which
+If you are currently using LibGDX with Java, give Kotlin - and **KTX** - a try. Kotlin might boost
+your performance with features such as nullable types, operator overloads, lambdas, inline methods,
+reified types, coroutines, type-safe builders, extension methods and many others, many of which
 are fully leveraged by **KTX**. With its modern design and pragmatic approach, Kotlin honestly
 feels like Java 2.0 - and by extension, **KTX** might feel like LibGDX 2.0 as well.
+
+If you are new to both LibGDX and Kotlin, but want to try out both, **KTX** tutorials are not
+a bad place to start. Besides, with IntelliJ's Java-to-Kotlin translation and seamless Java
+and Kotlin co-operability, you could easily follow LibGDX tutorials in Java and gradually rewrite
+them to Kotlin, which is a great way to learn the language.
 
 In other cases, this question comes down to _should you use LibGDX?_
 
@@ -29,6 +34,7 @@ framework for a while, LibGDX was used and tested by many game developers.
 * Wide range of utilities, including rendering, GUI, SFX, shaders, assets management, animations,
 entity-compontent-systems, AI, multithreading and physics, among others.
 * Good mobile support. Especially performant Android backend.
+* Freedom of building the engine tailored to fit your game.
 * Wide variety of on-line tutorials and books.
 * Can leverage Java standard library and ecosystem.
 * Customizable and relatively close to the metal. Can be very performant, despite Java's bad rep.
@@ -60,22 +66,22 @@ tests for each of its modules.
 custom collections, which do not implement Java standard library interfaces, nor do they follow
 any kind of common interface, which makes them inconsistent and difficult to work with.
 * Some decisions made in the name of performance are considered bad practices and might not
-provide any notable improvements anymore on modern platforms. Examples of this include public
+provide any notable improvements any more on modern platforms. Examples of this include public
 mutable fields, which used to be faster to access than relying on getters and setters.
 * The official HTML/WebGL backend relies on [GWT](http://www.gwtproject.org/) and works only
 with a subset of Java.
 
 ## Summary
 
-LibGDX is probably the best fit for **custom mobile 2D games**. By supporting desktop platforms,
-it might speed up the development compared to game frameworks focused entirely on mobile, and provide 
-additional sources of revenue.
+LibGDX is probably the best fit for **custom 2D mobile games**. Compared to similar frameworks
+that target mobile platforms exclusively, it might speed up the development, and possibly provide 
+additional sources of revenue if you plan on expanding to other platforms.
 
 **KTX** is a good choice if you:
 
 * are already familiar with LibGDX and plan on using Kotlin to develop your applications;
 * are familiar with Kotlin and want to use it for game development;
-* enjoy or need the relatively low-level abstraction of a game framework rather than a complete engine;
+* need the relatively low-level abstraction of a game framework rather than a complete engine;
 * plan on creating mobile 2D games that need a performant game engine;
 * want to learn Kotlin or improve your skills with a cool hobby project.
 
@@ -83,13 +89,13 @@ You might want to choose a different game framework or engine if you:
 
 * want to speed up game development with a visual editor;
 * plan on creating browser or 3D games;
-* do not want to deal with JVM and need something even more low-level;
+* do not want to deal with JVM and need something truly low-level;
 * do not enjoy Kotlin as a programming language.
 
 The only instance in which you might have to use LibGDX with Java rather than Kotlin
-is when you'd like to target the HTML/WebGL platform. But then again, since GWT is
-pretty convoluted and difficult to debug, there are better frameworks for browser 
-games out there.
+is when you'd like to target the HTML/WebGL platform with the official GWT backend.
+But then again, since GWT is pretty convoluted and difficult to debug, there are better
+frameworks for browser games out there.
 
 Note that there really is no single correct choice. Each framework and engine comes
 with its costs and downsides. The final advice is to _focus less on tools,_ and more
