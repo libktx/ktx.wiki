@@ -21,4 +21,5 @@ numerous examples.
 ### Getting help
 
 - [`question`-tagged issues](https://github.com/libktx/ktx/issues?q=label%3Aquestion) - feel free to [create a new issue](https://github.com/libktx/ktx/issues/new) and we'll do our best to answer.
-- [StackOverflow tag](https://stackoverflow.com/questions/tagged/libktx) - if your question is not specific to LibKTX utilities and you would also like to ask both the LibKTX and LibGDX community, tag your question with `libgdx` and `libktx`.
+- [StackOverflow tag](https://stackoverflow.com/questions/tagged/libktx) - if your question is not specific to the LibKTX features, and you would like to ask both the LibKTX and LibGDX communities, tag your question with both `libgdx` and `libktx`.
+- [Official Kotlin Slack](https://kotlinlang.slack.com/) - an active community of Kotlin developers. You might find `#libgdx` and `gamedev` channels useful.
