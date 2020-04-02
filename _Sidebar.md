@@ -2,8 +2,7 @@
 
 * **[[Home]]**
   * [[Choosing KTX]]
-* **Documentation**
-  * [Project documentation](https://github.com/libktx/ktx/blob/master/README.md)
+* [Project documentation](https://github.com/libktx/ktx/blob/master/README.md)
   * Common utilities
     * [ktx-app](https://github.com/libktx/ktx/tree/master/app#ktx-basic-application-utilities)
     * [ktx-graphics](https://github.com/libktx/ktx/tree/master/graphics#ktx-graphics-utilities)
