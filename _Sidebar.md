@@ -10,6 +10,7 @@
     * [collections](https://github.com/libktx/ktx/tree/master/collections#ktx-collection-utilities)
     * [math](https://github.com/libktx/ktx/tree/master/math#ktx-math-utilities)
     * [log](https://github.com/libktx/ktx/tree/master/log#ktx-logging)
+    * [preferences](https://github.com/libktx/ktx/tree/master/preferences#ktx-preference-utilities)
     * [async](https://github.com/libktx/ktx/tree/master/async#ktx-coroutines-support-and-threading-utilities)
     * [inject](https://github.com/libktx/ktx/tree/master/inject#ktx-dependency-injection)
   * GUI
@@ -21,8 +22,10 @@
     * [vis-style](https://github.com/libktx/ktx/tree/master/vis-style#ktx-visui-style-builders)
   * Assets
     * [assets](https://github.com/libktx/ktx/tree/master/assets#ktx-assets-management)
-    * [freetype](https://github.com/libktx/ktx/tree/master/freetype#ktx-freetype-font-utilities)
+    * [assets-async](https://github.com/libktx/ktx/tree/master/assets-async#ktx-asynchronous-file-loading)
     * [json](https://github.com/libktx/ktx/tree/master/json#ktx-json-serialization-utilities)
+    * [freetype](https://github.com/libktx/ktx/tree/master/freetype#ktx-freetype-font-utilities)
+    * [freetype-async](https://github.com/libktx/ktx/tree/master/freetype-async#ktx-freetype-font-asynchronous-loading-utilities)
   * Physics
     * [box2d](https://github.com/libktx/ktx/tree/master/box2d#ktx-box2d-physics-engine-utilities)
   * Libraries support
