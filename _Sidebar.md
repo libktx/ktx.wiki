@@ -4,6 +4,7 @@
   * [[Choosing KTX]]
 * **Documentation**
   * [General](https://github.com/libktx/ktx/blob/master/README.md)
+  * [KTX tutorial](https://github.com/Quillraven/SimpleKtxGame/wiki)
   * Common utilities
     * [app](https://github.com/libktx/ktx/tree/master/app#ktx-basic-application-utilities)
     * [graphics](https://github.com/libktx/ktx/tree/master/graphics#ktx-graphics-utilities)
