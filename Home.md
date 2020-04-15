@@ -12,6 +12,7 @@ numerous examples.
 ### Additional resources
 
 - [The official KTX website](https://libktx.github.io/) with some useful links.
+- [The official sources documentation](https://libktx.github.io/ktx/) generated from KTX code via Dokka.
 - [@Quillraven's simple KTX game tutorial](https://github.com/Quillraven/SimpleKtxGame/wiki) teaching the basics.
 - [@jojomickymack's blog](https://jojomickymack.gitlab.io/reverie/) about KTX.
 - [@jojomickymack's demos](https://github.com/jojomickymack?tab=repositories&q=&type=&language=kotlin) showcasing various modules of the framework.
