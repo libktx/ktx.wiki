@@ -32,4 +32,5 @@
   * Libraries support
     * [ashley](https://github.com/libktx/ktx/tree/master/ashley#ktx-ashley-entity-component-system-utilities)
     * [tiled](https://github.com/libktx/ktx/tree/master/tiled#ktx-tiled-map-editor-utilities)
+  * [Sources documentation](https://libktx.github.io/ktx/)
   * [Contribution guide](https://github.com/libktx/ktx/blob/develop/.github/CONTRIBUTING.md#contribution-guidelines)
