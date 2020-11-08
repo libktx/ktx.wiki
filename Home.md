@@ -2,19 +2,22 @@
 
 Welcome to the **KTX** wiki!
 
+## Getting started
+
+Each KTX module contains a `README.md` file with a list of features and numerous usage examples. If you are familiar with LibGDX, going through the official documentation is a great way to learn KTX.
+
+If you are a beginner, [@Quillraven's simple KTX game tutorial](https://github.com/Quillraven/SimpleKtxGame/wiki) goes through the basics of the framework and teaches you to create a very simple game with LibGDX and KTX.
+
+If you prefer videos, [@Quillraven's YouTube series](https://www.youtube.com/watch?v=7aa6CY7_j9U&list=PLTKHCDn5RKK-8lZmjZoG4rFywN_SLbZR8) goes through majority of the KTX modules. These tutorials are a bit more advanced. You can find the complete game [here](https://github.com/Quillraven/Dark-Matter).
+
 Unsure if you want to use the framework? Check out the [[Choosing KTX]] article.
 
-If you are looking for resources on how to use **KTX**, please refer to the
-[official LibGDX wiki](https://github.com/libgdx/libgdx/wiki) and `README.md` files
-of each **KTX** module. Extensions provided by **KTX** are listed and documented with
-numerous examples.
+[Official LibGDX wiki](https://github.com/libgdx/libgdx/wiki) will also prove useful, as it documents the framework that KTX is based upon.
 
 ### Additional resources
 
-- [The official KTX website](https://libktx.github.io/) with some useful links.
+- [The official KTX website](https://libktx.github.io/) with many useful links and open source projects.
 - [The official sources documentation](https://libktx.github.io/docs/ktx) generated from KTX code via Dokka.
-- [@Quillraven's simple KTX game tutorial](https://github.com/Quillraven/SimpleKtxGame/wiki) teaching the basics.
-- [@Quillraven's YouTube series](https://www.youtube.com/watch?v=7aa6CY7_j9U&list=PLTKHCDn5RKK-8lZmjZoG4rFywN_SLbZR8) about KTX.
 - [@jojomickymack's blog](https://jojomickymack.gitlab.io/reverie/) about KTX.
 - [@jojomickymack's demos](https://github.com/jojomickymack?tab=repositories&q=&type=&language=kotlin) showcasing various modules of the framework.
 - [Example applications (issue #19)](https://github.com/libktx/ktx/issues/19) lists a bunch of links, repositories and discussions about the project. It's a good starting point if you're looking for more resources.
