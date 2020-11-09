@@ -1,7 +1,9 @@
-> Should I use **KTX**?
+## *Should I use **KTX**?*
+
+### As a LibGDX and Kotlin user
 
 If you plan on using [LibGDX](http://libgdx.badlogicgames.com/) along with
-[Kotlin](http://kotlinlang.org/), then _yes_ - definitely.
+[Kotlin](http://kotlinlang.org/), then **yes** - definitely.
 
 LibGDX comes without native Kotlin support. **KTX** tries to address this by providing
 a wide range of fully tested utilities for various parts of the framework, some of which
@@ -9,16 +11,25 @@ you would probably end up writing yourself from scratch. With detailed guides an
 learning curve, **KTX** will speed up your development if you are already familiar with LibGDX
 and Kotlin.
 
-If you are currently using LibGDX with Java, give Kotlin - and **KTX** - a try. Kotlin might boost
+### As a LibGDX user
+
+If you are currently using LibGDX with Java, give Kotlin a try. Kotlin might boost
 your performance with features such as nullable types, operator overloads, lambdas, inline methods,
 reified types, coroutines, type-safe builders, extension methods and many others, many of which
 are fully leveraged by **KTX**. With its modern design and pragmatic approach, Kotlin honestly
 feels like Java 2.0 - and by extension, **KTX** might feel like LibGDX 2.0 as well.
 
-If you are new to both LibGDX and Kotlin, but want to try out both, **KTX** tutorials are not
-a bad place to start. Besides, with IntelliJ's Java-to-Kotlin translation and seamless Java
+### As a Java programmer
+
+If you are new to LibGDX and Kotlin, but want to try out both, **KTX** tutorials are not
+a bad place to start. With IntelliJ's Java-to-Kotlin translation, as well as seamless Java
 and Kotlin co-operability, you could easily follow LibGDX tutorials in Java and gradually rewrite
 them to Kotlin, which is a great way to learn the language.
+
+LibGDX is among the best 2D game frameworks in the Java ecosystem, so if you want to use
+your JVM experience to create games, **KTX** is not a bad choice overall.
+
+### As a gamedev enthusiast
 
 In other cases, this question comes down to _should you use LibGDX?_
 
@@ -27,7 +38,7 @@ frameworks. Unlike most popular full-fledged game engines, it lacks a visual edi
 works as a library that focuses on providing utilities and abstractions that ease game development.
 Let's explore some of its advantages and disadvantages.
 
-### The good
+#### The good
 
 * Battle-tested APIs used in a wide variety of published games. Being the most popular Java game
 framework for a while, LibGDX was used and tested by many game developers.
@@ -42,7 +53,7 @@ entity-compontent-systems, AI, multithreading and physics, among others.
 * Remains among the best options as far as JVM game frameworks and engines go.
 * Has an entire ecosystem of official and third-party extensions such as the **KTX** itself.
 
-### The bad
+#### The bad
 
 * Lack of a visual editor. The code-centric approach might be appealing to some, but arguably
 it requires much more time and effort to actually develop and release games compared to the
@@ -50,32 +61,33 @@ game engines such as Unity or Godot. Relies on third-party editors such as Tiled
 * JVM is an arguably poor choice for games. Excessive garbage collection can cause problems
 on slower machines and mobile devices. Manual resource management and pooling often produces
 non-idiomatic Java and Kotlin code.
-* Moderate, shrinking community.
-* Slow core framework development, increasingly rare releases. The LibGDX framework is relatively
-stable, but it is not as actively worked on as it used to be. The original main developer seems
-to have stopped contributing and managing the releases.
+* Moderate-sized community.
+* Relatively slow core framework development. The LibGDX framework is pretty stable, but it is
+not as actively worked on as it used to be. The original main developer seems to have stopped
+contributing and managing the releases.
 * Bare-bones 3D support. It is simply not the best fit for 3D games.
 * Lack of an asset shop.
 * Lack of commercial support.
 
-### The ugly
+#### The ugly
 
 * Lack of rigorous tests. This is partially addressed by **KTX**, which provides extensive unit
 tests for each of its modules.
-* Varying code quality. Some APIs are poorly designed and implemented. Examples of this include
-custom collections, which do not implement Java standard library interfaces, nor do they follow
-any kind of common interface, which makes them inconsistent and difficult to work with.
+* Varying code quality. Some APIs are poorly designed and implemented. For example, LibGDX users
+custom collections, which do not implement Java standard library interfaces or any kind of common
+interface, which makes them inconsistent and difficult to work with.
 * Some decisions made in the name of performance are considered bad practices and might not
 provide any notable improvements any more on modern platforms. Examples of this include public
-mutable fields, which used to be faster to access than relying on getters and setters.
+mutable fields, which used to be faster to access than relying on getters and setters, but often
+allow to corrupt the internal state of various objects.
 * The official HTML/WebGL backend relies on [GWT](http://www.gwtproject.org/) and works only
 with a subset of Java.
 
 ## Summary
 
 LibGDX is probably the best fit for **custom 2D mobile games**. Compared to similar frameworks
-that target mobile platforms exclusively, it might speed up the development, and possibly provide 
-additional sources of revenue if you plan on expanding to other platforms.
+that target mobile platforms exclusively, LibGDX might speed up the development with its desktop
+backend, and possibly provide additional sources of revenue if you plan on expanding to other platforms.
 
 **KTX** is a good choice if you:
 
@@ -89,13 +101,15 @@ You might want to choose a different game framework or engine if you:
 
 * want to speed up game development with a visual editor;
 * plan on creating browser or 3D games;
-* do not want to deal with JVM and need something truly low-level;
+* do not want to deal with JVM and need something very close to the metal;
 * do not enjoy Kotlin as a programming language.
 
 The only instance in which you might have to use LibGDX with Java rather than Kotlin
 is when you'd like to target the HTML/WebGL platform with the official GWT backend.
 But then again, since GWT is pretty convoluted and difficult to debug, there are better
 frameworks for browser games out there.
+
+---
 
 Note that there really is no single correct choice. Each framework and engine comes
 with its costs and downsides. The final advice is to _focus less on tools,_ and more
