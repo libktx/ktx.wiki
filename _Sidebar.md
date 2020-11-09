@@ -4,7 +4,7 @@
   * [[Choosing KTX]]
 * **Documentation**
   * [General](https://github.com/libktx/ktx/blob/master/README.md)
-  * [KTX tutorial](https://github.com/Quillraven/SimpleKtxGame/wiki)
+  * [Tutorial](https://github.com/Quillraven/SimpleKtxGame/wiki)
   * Common utilities
     * [app](https://github.com/libktx/ktx/tree/master/app#ktx-basic-application-utilities)
     * [graphics](https://github.com/libktx/ktx/tree/master/graphics#ktx-graphics-utilities)
@@ -34,3 +34,4 @@
     * [tiled](https://github.com/libktx/ktx/tree/master/tiled#ktx-tiled-map-editor-utilities)
   * [Sources documentation](https://libktx.github.io/docs/ktx/)
   * [Contribution guide](https://github.com/libktx/ktx/blob/develop/.github/CONTRIBUTING.md#contribution-guidelines)
+  * [Contributors](https://github.com/libktx/ktx/blob/develop/.github/CONTRIBUTORS.md)
