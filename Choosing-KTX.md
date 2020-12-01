@@ -111,7 +111,7 @@ frameworks for browser games out there.
 
 ---
 
-Note that there really is no single correct choice. Each framework and engine comes
+Note that there really is no single best choice. Each framework and engine comes
 with its costs and downsides. The final advice is to _focus less on tools,_ and more
 on game development. As you get familiar with a framework and game development principles,
 you will be productive regardless of your technology choices.
