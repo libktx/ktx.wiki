@@ -26,6 +26,7 @@ Unsure if you want to use the framework? Check out the [[Choosing KTX]] article.
 
 ### Getting help
 
-- [`question`-tagged issues](https://github.com/libktx/ktx/issues?q=label%3Aquestion) - feel free to [create a new issue](https://github.com/libktx/ktx/issues/new) and we'll do our best to answer.
+- [GitHub Discussions](https://github.com/libktx/ktx/discussions) - feel free to start a new discussion if you have any questions about the project.
+- [`question`-tagged issues](https://github.com/libktx/ktx/issues?q=label%3Aquestion) - if you think your problem might require some changes in KTX, [create a new issue](https://github.com/libktx/ktx/issues/new) and we'll do our best to help.
 - [StackOverflow tag](https://stackoverflow.com/questions/tagged/libktx) - if your question is not specific to the LibKTX features, and you would like to ask both the LibKTX and LibGDX communities, tag your question with both `libgdx` and `libktx`.
 - [Official Kotlin Slack](https://kotlinlang.slack.com/) - an active community of Kotlin developers. You might find `#gamedev` and `#libgdx` channels useful.
