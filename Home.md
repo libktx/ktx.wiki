@@ -4,15 +4,20 @@ Welcome to the **KTX** wiki!
 
 ## Getting started
 
-Each KTX module contains a `README.md` file with a list of features and numerous usage examples. If you are familiar with LibGDX, going through the official documentation is a great way to learn KTX.
+If you are unfamiliar with the [LibGDX](http://libgdx.com/) framework, check out the
+[official LibGDX wiki](https://github.com/libgdx/libgdx/wiki).
 
-If you are a beginner, [@Quillraven's simple KTX game tutorial](https://github.com/Quillraven/SimpleKtxGame/wiki) goes through the basics of the framework and teaches you to create a very simple game with LibGDX and KTX.
+Each KTX module contains a `README.md` file with a list of features and numerous usage examples.
+If you are familiar with LibGDX, going through the official documentation is a great way to learn KTX.
 
-If you prefer videos, [@Quillraven's YouTube series](https://www.youtube.com/watch?v=7aa6CY7_j9U&list=PLTKHCDn5RKK-8lZmjZoG4rFywN_SLbZR8) goes through majority of the KTX modules. These tutorials are a bit more advanced. You can find the complete game [here](https://github.com/Quillraven/Dark-Matter).
+If you are a beginner, [@Quillraven's simple KTX game tutorial](https://github.com/Quillraven/SimpleKtxGame/wiki)
+goes through the basics of the framework and teaches you to create a very simple game with LibGDX and KTX.
+
+If you prefer videos, [@Quillraven's YouTube series](https://www.youtube.com/watch?v=7aa6CY7_j9U&list=PLTKHCDn5RKK-8lZmjZoG4rFywN_SLbZR8)
+goes through majority of the KTX modules. These tutorials are a bit more advanced. You can find the complete game
+[here](https://github.com/Quillraven/Dark-Matter).
 
 Unsure if you want to use the framework? Check out the [[Choosing KTX]] article.
-
-[Official LibGDX wiki](https://github.com/libgdx/libgdx/wiki) will also prove useful, as it documents the framework that KTX is based upon.
 
 ### Additional resources
 

@@ -2,8 +2,8 @@
 
 ### As a LibGDX and Kotlin user
 
-If you plan on using [LibGDX](http://libgdx.badlogicgames.com/) along with
-[Kotlin](http://kotlinlang.org/), then **yes** - definitely.
+If you plan on using [LibGDX](http://libgdx.com/) along with [Kotlin](http://kotlinlang.org/),
+then **yes** - definitely.
 
 LibGDX comes without native Kotlin support. **KTX** tries to address this by providing
 a wide range of fully tested utilities for various parts of the framework, some of which
@@ -33,7 +33,7 @@ your JVM experience to create games, **KTX** is not a bad choice overall.
 
 In other cases, this question comes down to _should you use LibGDX?_
 
-[LibGDX](http://libgdx.badlogicgames.com/) is one of the most widely used open source Java game
+[LibGDX](http://libgdx.com/) is one of the most widely used open source Java game
 frameworks. Unlike most popular full-fledged game engines, it lacks a visual editor and instead
 works as a library that focuses on providing utilities and abstractions that ease game development.
 Let's explore some of its advantages and disadvantages.
