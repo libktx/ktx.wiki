@@ -2,10 +2,10 @@
 
 * **[[Home]]**
   * [[Choosing KTX]]
+  * [Tutorial](https://github.com/Quillraven/SimpleKtxGame/wiki)
   * [LibGDX wiki](https://github.com/libgdx/libgdx/wiki)
 * **Documentation**
   * [General](https://github.com/libktx/ktx/blob/master/README.md)
-  * [Tutorial](https://github.com/Quillraven/SimpleKtxGame/wiki)
   * Common utilities
     * [app](https://github.com/libktx/ktx/tree/master/app#ktx-basic-application-utilities)
     * [graphics](https://github.com/libktx/ktx/tree/master/graphics#ktx-graphics-utilities)
