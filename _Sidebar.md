@@ -2,10 +2,10 @@
 
 * **[[Home]]**
   * [[Choosing KTX]]
+  * [Tutorial](https://github.com/Quillraven/SimpleKtxGame/wiki)
   * [libGDX wiki](https://github.com/libgdx/libgdx/wiki)
 * **Documentation**
   * [General](https://github.com/libktx/ktx/blob/master/README.md)
-  * [Tutorial](https://github.com/Quillraven/SimpleKtxGame/wiki)
   * Common utilities
     * [app](https://github.com/libktx/ktx/tree/master/app#ktx-basic-application-utilities)
     * [graphics](https://github.com/libktx/ktx/tree/master/graphics#ktx-graphics-utilities)
@@ -33,6 +33,6 @@
   * Libraries support
     * [ashley](https://github.com/libktx/ktx/tree/master/ashley#ktx-ashley-entity-component-system-utilities)
     * [tiled](https://github.com/libktx/ktx/tree/master/tiled#ktx-tiled-map-editor-utilities)
-  * [Sources documentation](https://libktx.github.io/docs/ktx/)
+  * [Sources documentation](https://libktx.github.io/docs/)
   * [Contribution guide](https://github.com/libktx/ktx/blob/develop/.github/CONTRIBUTING.md#contribution-guidelines)
   * [Contributors](https://github.com/libktx/ktx/blob/develop/.github/CONTRIBUTORS.md)
