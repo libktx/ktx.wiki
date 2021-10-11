@@ -2,7 +2,7 @@
 
 * **[[Home]]**
   * [[Choosing KTX]]
-  * [LibGDX wiki](https://github.com/libgdx/libgdx/wiki)
+  * [libGDX wiki](https://github.com/libgdx/libgdx/wiki)
 * **Documentation**
   * [General](https://github.com/libktx/ktx/blob/master/README.md)
   * [Tutorial](https://github.com/Quillraven/SimpleKtxGame/wiki)

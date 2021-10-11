@@ -4,14 +4,14 @@ Welcome to the **KTX** wiki!
 
 ## Getting started
 
-If you are unfamiliar with the [LibGDX](http://libgdx.com/) framework, check out the
-[official LibGDX wiki](https://github.com/libgdx/libgdx/wiki).
+If you are unfamiliar with the [libGDX](http://libgdx.com/) framework, check out the
+[official libGDX wiki](https://github.com/libgdx/libgdx/wiki).
 
 Each KTX module contains a `README.md` file with a list of features and numerous usage examples.
-If you are familiar with LibGDX, going through the official documentation is a great way to learn KTX.
+If you are familiar with libGDX, going through the official documentation is a great way to learn KTX.
 
 If you are a beginner, [@Quillraven's simple KTX game tutorial](https://github.com/Quillraven/SimpleKtxGame/wiki)
-goes through the basics of the framework and teaches you to create a very simple game with LibGDX and KTX.
+goes through the basics of the framework and teaches you to create a very simple game with libGDX and KTX.
 
 If you prefer videos, [@Quillraven's YouTube series](https://www.youtube.com/watch?v=7aa6CY7_j9U&list=PLTKHCDn5RKK-8lZmjZoG4rFywN_SLbZR8)
 goes through majority of the KTX modules. These tutorials are a bit more advanced. You can find the complete game
@@ -26,12 +26,12 @@ Unsure if you want to use the framework? Check out the [[Choosing KTX]] article.
 - [@jojomickymack's blog](https://jojomickymack.gitlab.io/reverie/) about KTX.
 - [@jojomickymack's demos](https://github.com/jojomickymack?tab=repositories&q=&type=&language=kotlin) showcasing various modules of the framework.
 - [Example applications (issue #19)](https://github.com/libktx/ktx/issues/19) lists a bunch of links, repositories and discussions about the project. It's a good starting point if you're looking for more resources.
-- [awesome-libgdx](https://github.com/rafaskb/awesome-libgdx) repository with links to many useful LibGDX tools and libraries.
-- [gdx-liftoff](https://github.com/tommyettinger/gdx-liftoff) is a modern LibGDX project setup tool that supports KTX project templates.
+- [awesome-libgdx](https://github.com/rafaskb/awesome-libgdx) repository with links to many useful libGDX tools and libraries.
+- [gdx-liftoff](https://github.com/tommyettinger/gdx-liftoff) is a modern libGDX project setup tool that supports KTX project templates.
 
 ### Getting help
 
 - [GitHub Discussions](https://github.com/libktx/ktx/discussions) - feel free to start a new discussion if you have any questions about the project.
 - [`question`-tagged issues](https://github.com/libktx/ktx/issues?q=label%3Aquestion) - if you think your problem might require some changes in KTX, [create a new issue](https://github.com/libktx/ktx/issues/new) and we'll do our best to help.
-- [StackOverflow tag](https://stackoverflow.com/questions/tagged/libktx) - if your question is not specific to the LibKTX features, and you would like to ask both the LibKTX and LibGDX communities, tag your question with both `libgdx` and `libktx`.
+- [StackOverflow tag](https://stackoverflow.com/questions/tagged/libktx) - if your question is not specific to the KTX features, and you would like to ask both the KTX and libGDX communities, tag your question with both `libgdx` and `libktx`.
 - [Official Kotlin Slack](https://kotlinlang.slack.com/) - an active community of Kotlin developers. You might find `#gamedev` and `#libgdx` channels useful.
