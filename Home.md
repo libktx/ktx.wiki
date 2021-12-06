@@ -22,7 +22,7 @@ Unsure if you want to use the framework? Check out the [[Choosing KTX]] article.
 ### Additional resources
 
 - [The official KTX website](https://libktx.github.io/) with many useful links and open source projects.
-- [The official sources documentation](https://libktx.github.io/docs/ktx) generated from KTX code via Dokka.
+- [The official sources documentation](https://libktx.github.io/docs) generated from KTX code via Dokka.
 - [@jojomickymack's blog](https://jojomickymack.gitlab.io/reverie/) about KTX.
 - [@jojomickymack's demos](https://github.com/jojomickymack?tab=repositories&q=&type=&language=kotlin) showcasing various modules of the framework.
 - [Example applications (issue #19)](https://github.com/libktx/ktx/issues/19) lists a bunch of links, repositories and discussions about the project. It's a good starting point if you're looking for more resources.
