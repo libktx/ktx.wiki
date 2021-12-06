@@ -73,10 +73,11 @@ contributing and managing the releases.
 
 * Lack of rigorous tests. This is partially addressed by **KTX**, which provides extensive unit
 tests for each of its modules.
-* Varying code quality. Some APIs are poorly designed and implemented. For example, libGDX uses
+* Varying code quality. Some APIs are poorly designed and implemented. As an example, libGDX introduces
 custom collections, which do not implement Java standard library interfaces or any kind of common
 interface, which makes them inconsistent and difficult to work with. Some Kotlin collections
-utilities will not work out of the box with libGDX collections.
+utilities will not work out of the box with libGDX collections, or will use the generic `Iterable`
+implementations instead of the versions optimized for specific collection types.
 * Some decisions made in the name of performance are considered bad practices and might not
 provide any notable improvements nowadays on modern platforms. Examples of this include exposed
 public mutable fields like the collection sizes, which can be misused to corrupt the internal
