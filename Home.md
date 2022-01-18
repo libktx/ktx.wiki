@@ -5,7 +5,7 @@ Welcome to the **KTX** wiki!
 ## Getting started
 
 If you are unfamiliar with the [libGDX](http://libgdx.com/) framework, check out the
-[official libGDX wiki](https://github.com/libgdx/libgdx/wiki).
+[official libGDX wiki](https://libgdx.com/wiki).
 
 Each KTX module contains a `README.md` file with a list of features and numerous usage examples.
 If you are familiar with libGDX, going through the official documentation is a great way to learn KTX.
