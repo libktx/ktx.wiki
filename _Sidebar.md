@@ -24,9 +24,6 @@
   * [math](https://github.com/libktx/ktx/tree/master/math)
   * [log](https://github.com/libktx/ktx/tree/master/log)
   * [preferences](https://github.com/libktx/ktx/tree/master/preferences)
-  * [inject](https://github.com/libktx/ktx/tree/master/inject)
-  * [reflect](https://github.com/libktx/ktx/tree/master/reflect)
-  * [script](https://github.com/libktx/ktx/tree/master/script)
 * GUI
   * [scene2d](https://github.com/libktx/ktx/tree/master/scene2d)
   * [style](https://github.com/libktx/ktx/tree/master/style)
@@ -44,6 +41,12 @@
   * [freetype-async](https://github.com/libktx/ktx/tree/master/freetype-async)
 * Physics
   * [box2d](https://github.com/libktx/ktx/tree/master/box2d)
+* Scripting
+  * [ai](https://github.com/libktx/ktx/tree/master/ai)
+  * [script](https://github.com/libktx/ktx/tree/master/script)
+* Advanced utilities
+  * [inject](https://github.com/libktx/ktx/tree/master/inject)
+  * [reflect](https://github.com/libktx/ktx/tree/master/reflect)
 * Libraries support
   * [ashley](https://github.com/libktx/ktx/tree/master/ashley)
   * [artemis](https://github.com/libktx/ktx/tree/master/artemis)
